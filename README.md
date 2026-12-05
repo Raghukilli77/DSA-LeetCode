@@ -126,12 +126,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/0682-baseball-game/) | Easy |
 | [0739-daily-temperatures](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/0739-daily-temperatures/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/0412-fizz-buzz/) | Easy |
 | [0682-baseball-game](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/0682-baseball-game/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0649-dota2-senate](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/0649-dota2-senate/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
