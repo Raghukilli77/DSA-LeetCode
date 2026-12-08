@@ -1,23 +1,22 @@
 class StockSpanner {
 private:
     vector<int> prices;
+    vector<int> spans; // Stores the computed answer for every past day
 
 public:
     StockSpanner() {}
     
     int next(int price) {
-        prices.push_back(price);
-        int count = 1; // Include today
+        int count = 1;
+        int i = prices.size() - 1; // Start at the previous day
         
-        // Traverse backward from the second-to-last element down to 0
-        for (int i = prices.size() - 2; i >= 0; i--) {
-            if (prices[i] <= price) {
-                count++;
-            } else {
-                break; // Stop as soon as a strictly greater price is found
-            }
+        while (i >= 0 && prices[i] <= price) {
+            count += spans[i]; // Absorb all days that prices[i] already beat
+            i -= spans[i];     // Jump directly past that entire block
         }
         
+        prices.push_back(price);
+        spans.push_back(count);
         return count;
     }
 };
