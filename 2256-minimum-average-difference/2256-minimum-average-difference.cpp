@@ -8,17 +8,19 @@ public:
         }
         
         long long mn = LLONG_MAX;
-        long long leftsum = 0;
+        long long left = 0;
         int ans = 0;
         
         for (int i = 0; i < n; i++) {
-            leftsum += nums[i];
-            long long rightsum = total - leftsum;
+            left += nums[i];
+            long long right = total - left;
 
-            long long leftavg = leftsum / (i + 1);
-            long long rightavg = (i == n - 1) ? 0 : rightsum / (n - i - 1);
+            long long a = left / (i + 1);
 
-            long long diff = abs(leftavg - rightavg);
+            long long b = (i == n-1)
+                          ? 0 : right / (n-i-1);
+
+            long long diff = abs(a-b);
             if (diff < mn) {
                 mn = diff;
                 ans = i;
