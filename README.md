@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2097-valid-arrangement-of-pairs](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2133-check-if-every-row-and-column-contains-all-numbers/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2762-continuous-subarrays](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2762-continuous-subarrays/) | Medium |
 ## Hash Table
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/0645-set-mismatch/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2133-check-if-every-row-and-column-contains-all-numbers/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/0412-fizz-buzz/) | Easy |
 | [0682-baseball-game](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/0682-baseball-game/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## String
 | Problem Name | Difficulty |
