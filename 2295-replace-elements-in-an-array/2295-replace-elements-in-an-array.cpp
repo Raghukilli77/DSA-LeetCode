@@ -20,3 +20,14 @@ public:
         return nums;
     }
 };
+
+//index map
+//Grab old_val and new_val from the operation.
+
+// Look up the idx of old_val in the map.
+
+// Put new_val into nums[idx].
+
+// Remove old_val from the map.
+
+// Save new_val with that same idx in the map so future operations can find it.
