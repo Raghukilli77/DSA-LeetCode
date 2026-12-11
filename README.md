@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1768-merge-strings-alternately](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/1768-merge-strings-alternately/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Union-Find
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0649-dota2-senate](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/0649-dota2-senate/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1768-merge-strings-alternately](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/1768-merge-strings-alternately/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
