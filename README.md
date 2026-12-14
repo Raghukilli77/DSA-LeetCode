@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2133-check-if-every-row-and-column-contains-all-numbers/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/0392-is-subsequence/) | Easy |
 | [0509-fibonacci-number](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/0509-fibonacci-number/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -259,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/1672-richest-customer-wealth/) | Easy |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2133-check-if-every-row-and-column-contains-all-numbers/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
