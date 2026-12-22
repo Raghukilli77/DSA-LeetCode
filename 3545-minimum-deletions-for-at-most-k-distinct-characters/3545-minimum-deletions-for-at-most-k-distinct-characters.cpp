@@ -6,32 +6,21 @@ public:
             freq[s[i]]++;
         }
          int distinct = freq.size();
+                int del;
 
         if(distinct <=k){
-            return 0;
+            del = 0;
         }
 
-        int del =0;
-        
-        vector<pair<int, char>> ans;
-
-        for (auto& it : freq) {
-            ans.push_back({it.second, it.first});
+      vector<int> count;
+        for(auto i:freq){
+            count.push_back(i.second);
         }
 
-        sort(ans.begin(), ans.end());
-
-
-
-
-        
-        for(auto&it:ans){
-            if(distinct <= k){
-                break;
-            }
-            del += it.first;
-            distinct--;
-
+        sort(count.begin(),count.end());
+        int a=distinct-k;
+        for(int i=0;i<a;i++){
+            del+=count[i];
         }
         
         return del;
