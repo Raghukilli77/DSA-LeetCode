@@ -5,10 +5,9 @@ public:
         for(int i=0;i<s.length();i++){
             freq[s[i]]++;
         }
-         int distinct = freq.size();
                 int del;
 
-        if(distinct <=k){
+        if(freq.size() <= k){
             del = 0;
         }
 
@@ -18,7 +17,7 @@ public:
         }
 
         sort(count.begin(),count.end());
-        int a=distinct-k;
+        int a=freq.size()-k;
         for(int i=0;i<a;i++){
             del+=count[i];
         }
