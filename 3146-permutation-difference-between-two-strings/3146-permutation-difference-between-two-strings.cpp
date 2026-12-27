@@ -1,19 +1,16 @@
 class Solution {
 public:
     int findPermutationDifference(string s, string t) {
-         vector<int>pos[26];
-        for(int i=0;i<t.length();i++){
-            int c = t[i] - 'a';
-            pos[c].push_back(i);
-        }
-        int idx[26] = {0};
-        long long  ans =0;
+        int sum =0;
         for(int i=0;i<s.length();i++){
-            int c = s[i] - 'a';
-            int j = pos[c][idx[c]];
-            ans += abs(i-j);
-            idx[c]++;
+            int c;
+            for(int j =0;j<s.length();j++){
+                if(s[i] == t[j]){
+                    c = abs(i-j);
+                }
+            }
+            sum +=c;
         }
-        return ans;
+        return sum;
     }
 };
