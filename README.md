@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2133-check-if-every-row-and-column-contains-all-numbers/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3146-permutation-difference-between-two-strings](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3146-permutation-difference-between-two-strings](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
