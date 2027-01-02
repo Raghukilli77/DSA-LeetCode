@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0645-set-mismatch](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/0645-set-mismatch/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2133-check-if-every-row-and-column-contains-all-numbers/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0649-dota2-senate](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/0649-dota2-senate/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/1768-merge-strings-alternately/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Raghukilli77/DSA-LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
